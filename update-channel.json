@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "PerFolderPrefs@kamens.us": {
+      "updates": [
+        {
+          "version": "0.1",
+          "update_info_url": "https://github.com/jikamens/TBPerFolderPreferences/releases/tag/v0.1",
+          "update_link": "https://github.com/jikamens/TBPerFolderPreferences/releases/download/v0.1/PerFolderPreferences.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
