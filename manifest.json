@@ -2,7 +2,7 @@
     "manifest_version": 2,
     "name": "Per Folder Preferences",
     "description": "Change Thunderbird preferences based on currently displayed folder",
-    "version": "0.1",
+    "version": "0.2",
     "browser_specific_settings": {
         "gecko": {
             "id": "PerFolderPrefs@kamens.us",
