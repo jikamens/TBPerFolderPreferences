@@ -150,14 +150,14 @@ async function storageChangedListener() {
 
 async function startup() {
     await storageChangedListener();
+    messenger.mailTabs.onDisplayedFolderChanged.addListener(
+        mailtabsDisplayedFolderChangedListener);
+    messenger.tabs.onActivated.addListener(tabsActivatedListener);
+    messenger.tabs.onUpdated.addListener(tabsUpdatedListener);
+    messenger.windows.onFocusChanged.addListener(windowsFocusChangedListener);
+    messenger.storage.local.onChanged.addListener(storageChangedListener);
     await windowsFocusChangedListener(
         (await messenger.windows.getCurrent()).id);
 }
 
-messenger.mailTabs.onDisplayedFolderChanged.addListener(
-    mailtabsDisplayedFolderChangedListener);
-messenger.tabs.onActivated.addListener(tabsActivatedListener);
-messenger.tabs.onUpdated.addListener(tabsUpdatedListener);
-messenger.windows.onFocusChanged.addListener(windowsFocusChangedListener);
-messenger.storage.local.onChanged.addListener(storageChangedListener);
 startup();
