@@ -32,14 +32,11 @@ async function setPreferences(folder) {
         found.push(prefName);
         const oldValue = await messenger.LegacyPrefs.getPref(prefName);
         if (typeof(oldValue) == "boolean") {
-            console.log("is boolean");
             if (prefValue.toLowerCase() == "false") {
                 prefValue = false;
-                console.log("boolean false");
             }
             else if (prefValue.toLowerCase() == "true") {
                 prefValue = true;
-                console.log("boolean true");
             }
             else {
                 error(`Value for ${prefName} must be "true" or "false"`);
