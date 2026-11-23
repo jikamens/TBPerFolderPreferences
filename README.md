@@ -33,3 +33,9 @@ Jonathan Kamens <[jik@kamens.us](mailto:jik@kamens.us)>
 This Source Code Form is subject to the terms of the Mozilla Public
 License, v. 2.0. If a copy of the MPL was not distributed with this
 file, you can obtain one at https://mozilla.org/MPL/2.0/.
+
+## Generative AI policy
+
+This project does not solicit or accept work produced with substantive assistance from generative AI. Only [hand-crafted code][hcc] is welcome here.
+
+[hcc]: https://handcraftedcode.org
